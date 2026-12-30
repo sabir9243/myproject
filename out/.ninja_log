@@ -1,0 +1,4 @@
+# ninja log v7
+3	113	8203574270591145	CMakeFiles/FW.elf.dir/startup/main.c.obj	3e29d7762f2ce651
+10	120	8203574270668295	CMakeFiles/FW.elf.dir/startup/startup.c.obj	9eab7b9432674df3
+22	128	8203574270806428	CMakeFiles/FW.elf.dir/drivers/gpio.c.obj	e3639fb52460426c
