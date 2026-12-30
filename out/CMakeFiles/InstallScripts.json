@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"D:/my-projects/project/out/cmake_install.cmake",
-		"D:/my-projects/project/out/drivers/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

@@ -1,5 +1,0 @@
-D:/my-projects/project/out/CMakeFiles/FW.elf.dir
-D:/my-projects/project/out/CMakeFiles/edit_cache.dir
-D:/my-projects/project/out/CMakeFiles/rebuild_cache.dir
-D:/my-projects/project/out/drivers/CMakeFiles/edit_cache.dir
-D:/my-projects/project/out/drivers/CMakeFiles/rebuild_cache.dir
