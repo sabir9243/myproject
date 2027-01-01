@@ -13,7 +13,8 @@ SECTIONS
   .isr_vector :
   {
     . = ALIGN(4);
-    KEEP(*(.isr_vector))
+    KEEP(*(.vectors))
+    KEEP(*(.embedded_block))
     . = ALIGN(4);
   } > FLASH
 
