@@ -11,7 +11,7 @@ set(CPU_FLAGS -mcpu=cortex-m33
               -mthumb 
             )
 
-set(LINKER_SCRIPT "${CMAKE_CURRENT_SOURCE_DIR}/startup/linker.ld")
+set(LINKER_SCRIPT "${CMAKE_CURRENT_SOURCE_DIR}/startup/linkerscript.ld")
 
 # Apply compiler & linker flags globally to all targets in this project
 add_compile_options(

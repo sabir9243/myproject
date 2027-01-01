@@ -5,7 +5,7 @@ extern uint32_t _estack;
 extern uint32_t _sidata, _sdata, _edata;
 extern uint32_t _sbss, _ebss;
 
-int main(void);
+extern int main(void);
 
 void Default_Handler(void) {
     while (1) { __asm volatile("wfi"); }
